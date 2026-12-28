@@ -1,0 +1,21 @@
+Post-install notes (Hyprland on Arch)
+
+1) Run the installer script:
+   ~/.config/hypr/install-hyprland-tools-arch.sh
+
+2) Make sure PipeWire user services are running:
+   systemctl --user enable --now pipewire pipewire-pulse wireplumber
+
+3) If screen sharing doesn’t work, log out/in and verify portals:
+   systemctl --user restart xdg-desktop-portal xdg-desktop-portal-hyprland
+
+4) If you want notifications, start `swaync` (not mako):
+   swaync
+
+5) Optional autostart lines you can add to `~/.config/hypr/hyprland.conf`:
+   exec-once = nm-applet &
+   exec-once = blueman-applet &
+   exec-once = waybar &
+   exec-once = hyprpaper &
+   exec-once = swaync &
+   exec-once = /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &

@@ -1,0 +1,22 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "lyricsOnPanel": {
+      "repo": "https://github.com/KangweiZhu/lyrics-on-panel",
+      "path": "dms",
+      "commit": "9a6f2b5ca734c11bb2fcea1644313da52056f51e"
+    },
+    "materialPlayer": {
+      "repo": "https://github.com/notsopreety/materialPlayer",
+      "commit": "0305afcd246e91c19cc03b44dc4f354ab78621c3"
+    },
+    "splayerDesktopLyrics": {
+      "repo": "https://github.com/brkp/DMS_splayerLyrics",
+      "commit": "44fa00c9c65ac555b632e86cbd611d28656cf354"
+    },
+    "splayerLyrics": {
+      "repo": "https://github.com/lycbowen/SPlayerLyrics",
+      "commit": "847421f887030af000d01b5baac16b4bfb8e258d"
+    }
+  }
+}

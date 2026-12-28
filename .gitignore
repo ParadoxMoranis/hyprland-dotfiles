@@ -1,0 +1,24 @@
+# Local editor state and generated files
+.claude/
+.codex/
+**/.claude/
+**/.codex/
+*.tmp
+*.tmp.*
+*.bak
+*.bak.*
+*.backup*
+**/backups/
+__pycache__/
+*.py[cod]
+clipboard-pinned.txt
+**/clipboard-pinned.txt
+credentials
+credentials.*
+**/credentials
+**/credentials.*
+.env
+.env.*
+**/settings.json
+**/plugin_settings.json
+**/icc.json
